@@ -491,3 +491,13 @@ td strong { color: var(--ink); }
   * { transition: none !important; animation: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* ---- article charts ---- */
+.figure.chart { margin: 26px 0 30px; }
+.figure.chart img {
+  width: 100%; height: auto; display: block;
+  background: var(--paper); border: 1px solid var(--rule);
+}
+.figure.chart figcaption {
+  font-size: 13px; color: var(--muted); padding-top: 10px; line-height: 1.55;
+}
